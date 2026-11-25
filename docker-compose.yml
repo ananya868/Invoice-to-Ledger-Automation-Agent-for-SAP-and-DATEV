@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: ia_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ia_user
+      POSTGRES_PASSWORD: ia_password
+      POSTGRES_DB: invoice_automation
+    ports:
+      - "5432:5432"
+    volumes:
+      - ia_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  ia_postgres_data:

@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+faker==33.1.0
+pytest==8.3.4
+langgraph==0.2.62
+litellm==1.55.8
+pdfplumber==0.11.4
+fpdf2==2.8.2
+langfuse==2.57.0
+tqdm==4.67.1
+python-multipart==0.0.20
+locust==2.32.4
