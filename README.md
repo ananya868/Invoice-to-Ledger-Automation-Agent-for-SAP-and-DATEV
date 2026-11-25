@@ -10,7 +10,7 @@ Built for the German accounts-payable setting: German VAT rules (19%, 7%, 0%, re
 
 ## Demo video
 
-> 🎬 Demo video coming here (57 seconds: one invoice booked automatically, one stopped for a price mismatch).
+[ 🎬 Demo video coming here (57 seconds: one invoice booked automatically, one stopped for a price mismatch).](https://github.com/user-attachments/assets/e0f9f3ae-7696-4152-9e31-ec1db1068df0)
 
 ## The problem
 
